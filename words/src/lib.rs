@@ -1,4 +1,6 @@
-#![feature(test, anonymous_lifetime_in_impl_trait)]
+#![cfg_attr(test, feature(test))]
+
+#[cfg(test)]
 extern crate test;
 
 pub use games::*;

@@ -25,7 +25,8 @@ The project includes an interactive web interface built with HTMX for:
 
 ## Technical Requirements
 
-- Rust 1.70 or higher
+- Rust 1.99.1 for the Docker build
+- Rust nightly for workspace tests and benchmarks (selected by `rust-toolchain.toml`)
 
 ## Getting Started
 

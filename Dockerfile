@@ -1,10 +1,12 @@
-FROM rust:1.73.0-alpine as backend-builder
+FROM rust:1.99.1-alpine AS backend-builder
 
 RUN apk update && apk upgrade
 RUN apk add --no-cache musl-dev
 
 WORKDIR /app
-COPY . .
+COPY Cargo.toml Cargo.lock ./
+COPY web/ web/
+COPY words/ words/
 
 RUN cargo build --package web --release --locked
 
